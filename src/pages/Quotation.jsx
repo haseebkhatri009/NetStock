@@ -32027,7 +32027,6 @@
 
 
 
-
 import { useState, useEffect, useRef, useMemo } from 'react'
 import { ref, push, onValue, update, remove, get, set } from 'firebase/database'
 import { useAuth } from '../context/AuthContext'
@@ -35771,7 +35770,7 @@ export default function Quotation() {
                         '#374151',
                       display:
                         'block',
-                      marginBottom:
+                    marginBottom:
                         '5px'
                     }}
                   >
@@ -37642,14 +37641,14 @@ export default function Quotation() {
                 <div
                   className="terms-section"
                   style={{
-                    minHeight:
-                      '58mm',
+                    height:
+                      'auto',
                     border:
                       '0.35mm solid #062d73',
                     borderTop:
                       '0',
                     padding:
-                      '3mm 4mm',
+                      '2mm 4mm',
                     fontSize:
                       '9px'
                   }}
@@ -37668,11 +37667,11 @@ export default function Quotation() {
                     className="terms-content"
                     style={{
                       marginTop:
-                        '3mm',
+                        '1.5mm',
                       whiteSpace:
                         'pre-wrap',
                       lineHeight:
-                        '1.5'
+                        '1.4'
                     }}
                   >
                     {
